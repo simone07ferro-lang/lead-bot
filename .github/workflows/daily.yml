@@ -2,12 +2,16 @@ name: Lead Bot Giornaliero
 
 on:
   schedule:
-    - cron: '0 8 * * *'   # 09:00 in inverno, 10:00 con l'ora legale
+    - cron: '30 5 * * *'   # 06:30 in inverno, 07:30 con l'ora legale
   workflow_dispatch:
+    inputs:
+      ricerca:
+        description: 'Cosa cercare (vuoto = categoria del giorno). Es: Parrucchiere Torino Santa Rita'
+        required: false
+        default: ''
 
 permissions:
   contents: write
-  models: read
 
 concurrency:
   group: lead-bot
@@ -27,13 +31,13 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RICERCA: ${{ github.event.inputs.ricerca }}
         run: python bot.py
       - name: Salva siti e database su GitHub
         run: |
           git config user.name "LeadBot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add siti contattati.json
+          git add leads contattati.json
           git commit -m "Lead del $(date +%F)" || exit 0
           git pull --rebase
           git push
