@@ -2,16 +2,21 @@ name: Lead Bot Giornaliero
 
 on:
   schedule:
-    - cron: '0 8 * * *'
+    - cron: '0 8 * * *'   # 09:00 in inverno, 10:00 con l'ora legale
   workflow_dispatch:
 
 permissions:
   contents: write
   models: read
 
+concurrency:
+  group: lead-bot
+  cancel-in-progress: false
+
 jobs:
   run-bot:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +32,8 @@ jobs:
       - name: Salva siti e database su GitHub
         run: |
           git config user.name "LeadBot"
-          git config user.email "bot@github.com"
-          git add .
-          git commit -m "Aggiornamento lead giornalieri" || exit 0
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siti contattati.json
+          git commit -m "Lead del $(date +%F)" || exit 0
+          git pull --rebase
           git push
