@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-26",
+  "lead": [
+    {
+      "data": "2026-12-26",
+      "ricerca": "Estetista Torino",
+      "nome": "Beauty skin",
+      "place_id": "ChIJyWrjZb9tiEcR_-SYlDHmbv4",
+      "categoria": "Centro estetico",
+      "indirizzo": "Via Chiesa della Salute, 41, 10147 Torino TO, Italia",
+      "telefono": "+39 327 660 5458",
+      "voto": 4.8,
+      "recensioni": 45,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Beauty%20skin&query_place_id=ChIJyWrjZb9tiEcR_-SYlDHmbv4",
+      "instagram": "",
+      "orari": [],
+      "estratti_recensioni": [
+        "Professionale, estetista di primo ordine, mi sono trovato benissimo con le sedute laser",
+        "Simona è la migliore, in assoluto. Niente da aggiungere. Consigliatissima!!",
+        "Simona è competente, professionale e ogni volta che vado da lei mi sento coccolata!",
+        "Simona, la proprietaria del centro è bravissima, molto competente e professionale! Vado da lei per qualsiasi trattamento e mi sono sempre trovata bene! Ormai sono sua cliente da anni! Straconsigliata, per me la migliore in assoluto in zona!",
+        "Bravissima Simona!!<br>consigliata da un'amica. Ho fatto il trucco permanente alle sopraciglia : un vero capolavoro che solo una professionista sa fare. Il centro Beauty Skin e' accogliente curato e soprattutto pulito, dove Simona accoglie sempre con cordialita' e professionalita'. Lo consiglio, sicuramente ci tornero'."
+      ]
+    },
+    {
+      "data": "2026-12-26",
+      "ricerca": "Estetista Torino",
+      "nome": "Pura Beauty Concept",
+      "place_id": "ChIJiyg8z4ttiEcR_fBNm98DKXE",
+      "categoria": "Centro estetico",
+      "indirizzo": "Via S. Francesco da Paola, 29, 10123 Torino TO, Italia",
+      "telefono": "+39 347 092 4625",
+      "voto": 4.9,
+      "recensioni": 93,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Pura%20Beauty%20Concept&query_place_id=ChIJiyg8z4ttiEcR_fBNm98DKXE",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "lunedì",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "martedì",
+          "hours": "10 to 21"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "10 to 19:30"
+        },
+        {
+          "day": "giovedì",
+          "hours": "10 to 19:30"
+        },
+        {
+          "day": "venerdì",
+          "hours": "10 to 19:30"
+        },
+        {
+          "day": "sabato",
+          "hours": "10 to 17:30"
+        }
+      ],
+      "estratti_recensioni": [
+        "Accoglienza perfetta, pulizia eccezionale e cura del cliente. Le ragazze tutte bravissime",
+        "The manicure and pedicure services are exceptional! Daria is a true magician 🤌🏻<br>The staff are very helpful and polite, and all the products and materials are of high quality.<br>Everything is just as good as in the best salons in Kyiv! 🫶🏻",
+        "Ottimo centro estetico.<br><br>L’ambiente è pulito e ben curato. Tutto il personale è stato gentile, competente e professionale.<br><br>Ho fatto una manicure con le dual form e sono rimasta molto soddisfatta; tecnica e precisione impeccabile!<br>Un servizio di qualità, assolutamente consigliato✨",
+        "Ambiente accogliente e pulito. Manicure in gel russa perfetta. Team gentile e molto professionale. Consiglio al 100%."
+      ]
+    }
+  ]
+}
