@@ -27,7 +27,7 @@ RICERCHE = [
     "Pasticceria Torino Santa Rita",
     "Officina auto Torino Santa Rita",
 ]
-MIN_RECENSIONI = 30
+MIN_RECENSIONI = 90
 VOTO_MINIMO = 4.2
 LEAD_AL_GIORNO = 2
 POSTI_PER_RICERCA = 20  # meno posti = meno credito Apify consumato
