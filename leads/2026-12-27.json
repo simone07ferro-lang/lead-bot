@@ -1,0 +1,102 @@
+{
+  "data": "2026-12-27",
+  "lead": [
+    {
+      "data": "2026-12-27",
+      "ricerca": "Parrucchieri Torino mirafiori",
+      "nome": "Sole e Tempesta",
+      "place_id": "ChIJE10VHBITiEcRE7Uhf4NDIs8",
+      "categoria": "Salone da parrucchiere",
+      "indirizzo": "42/M, Via Plava, 10135 Torino TO, Italia",
+      "telefono": "+39 011 263 6733",
+      "voto": 4.6,
+      "recensioni": 149,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Sole%20e%20Tempesta&query_place_id=ChIJE10VHBITiEcRE7Uhf4NDIs8",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "lunedì",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "martedì",
+          "hours": "09 to 18:30"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "09 to 18"
+        },
+        {
+          "day": "giovedì",
+          "hours": "09 to 18:30"
+        },
+        {
+          "day": "venerdì",
+          "hours": "09 to 18:30"
+        },
+        {
+          "day": "sabato",
+          "hours": "09 to 18:30"
+        }
+      ],
+      "estratti_recensioni": [
+        "Professionalità e gentilezza. Ambiente allegro.",
+        "Grate people since last 2 years I am going there almost every month. And I don't speak Italian and they don't speak English but still they are very helpful",
+        "Beh,io non conosco il salone,ma mai dire mai che dove si arriverà territorio e un Assistente Sociale che sguardo da Torino x Modugno",
+        "Bravissimi tutti e prezzi onestissimi."
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "ricerca": "Parrucchieri Torino mirafiori",
+      "nome": "Formato Parrucchieri",
+      "place_id": "ChIJged0Mh4TiEcRNd9Ai8mkGb0",
+      "categoria": "Parrucchiere",
+      "indirizzo": "Via Nichelino, 16, 10135 Torino TO, Italia",
+      "telefono": "+39 011 619 7285",
+      "voto": 4.9,
+      "recensioni": 374,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Formato%20Parrucchieri&query_place_id=ChIJged0Mh4TiEcRNd9Ai8mkGb0",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "lunedì",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "martedì",
+          "hours": "09 to 19"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "10:30 to 19"
+        },
+        {
+          "day": "giovedì",
+          "hours": "12 to 21"
+        },
+        {
+          "day": "venerdì",
+          "hours": "09 to 19"
+        },
+        {
+          "day": "sabato",
+          "hours": "09 to 19"
+        }
+      ],
+      "estratti_recensioni": [
+        "Esperienza fantastica! Enrico ,Silvia e il loro staff sono tutti gentilissimi e molto professionali, mi sono sentita come sempre ascoltata e coccolata dall'inizio alla fine. Il risultato è andato oltre le mie aspettative: capelli bellissimi, luminosi e curati nei dettagli. Super consigliati!!",
+        "Vado in questo salone da quasi un decennio, per me è una garanzia 🤎",
+        "Andare dal parrucchiere vuol dire anche rilassarsi ,per me da Formato è il luogo ideale Grande professionalità ,consigli sempre adeguati Esco veramente felice ,ragazze rispettose e competenti da soddisfare pienamente il cliente"
+      ]
+    }
+  ]
+}
