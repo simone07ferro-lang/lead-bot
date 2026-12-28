@@ -1,0 +1,103 @@
+{
+  "data": "2026-12-28",
+  "lead": [
+    {
+      "data": "2026-12-28",
+      "ricerca": "Parrucchiere Torino Santa Rita",
+      "nome": "Artema- Parrucchiere Donna e Uomo",
+      "place_id": "ChIJ8f2TyJcTiEcRmZTyZztew3s",
+      "categoria": "Parrucchiere",
+      "indirizzo": "Via Gorizia, 165, 10137 Torino TO, Italia",
+      "telefono": "+39 011 417 5755",
+      "voto": 4.6,
+      "recensioni": 205,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Artema-%20Parrucchiere%20Donna%20e%20Uomo&query_place_id=ChIJ8f2TyJcTiEcRmZTyZztew3s",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "lunedì",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "martedì",
+          "hours": "09 to 18"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "09 to 18"
+        },
+        {
+          "day": "giovedì",
+          "hours": "09 to 18"
+        },
+        {
+          "day": "venerdì",
+          "hours": "09 to 18:30"
+        },
+        {
+          "day": "sabato",
+          "hours": "09 to 18"
+        },
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        }
+      ],
+      "estratti_recensioni": [
+        "Sono arrivata a Torino quasi un anno fa, non è stato facile trovare una parrucchiera che sapesse fare biondo freddo,loro sono riusciti nell' impresa e in più ho risanato capelli.. Professionali e simpaticissime...",
+        "Ottima esperienza, tutto perfetto. Ragazze gentili e professionali. 😃",
+        "Posso dire che  mi sono sentita coccolata, gentilissimi,professionali.Il taglio mi piace moltissimo,e il colore e top.Grazie, ritornerò di sicuro..",
+        "Frequento il salone da poco.. ho provato il taglio il colore la piega e manicure e sono molto soddisfatta! Ottimo rapporto qualità prezzo! Salone accogliente e personale professionale e molto disponibile! consigliatissimo !"
+      ]
+    },
+    {
+      "data": "2026-12-28",
+      "ricerca": "Parrucchiere Torino Santa Rita",
+      "nome": "Parrucchiere Lulu (Uomo Donna Bambini)",
+      "place_id": "ChIJ47zi9y9tiEcRkrGCs6J6_bA",
+      "categoria": "Parrucchiere",
+      "indirizzo": "Via Barletta, 66/B, 10136 Torino TO, Italia",
+      "telefono": "+39 339 810 2277",
+      "voto": 4.3,
+      "recensioni": 121,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Parrucchiere%20Lulu%20(Uomo%20Donna%20Bambini)&query_place_id=ChIJ47zi9y9tiEcRkrGCs6J6_bA",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "lunedì",
+          "hours": "09 to 20"
+        },
+        {
+          "day": "martedì",
+          "hours": "09 to 20"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "09 to 20"
+        },
+        {
+          "day": "giovedì",
+          "hours": "09 to 20"
+        },
+        {
+          "day": "venerdì",
+          "hours": "08:30 to 20"
+        },
+        {
+          "day": "sabato",
+          "hours": "08:30 to 20"
+        },
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        }
+      ],
+      "estratti_recensioni": [
+        "Ottimo servizio efficiente, ottimo prezzo",
+        "Prezzo giusto, taglio veloce, preciso, impeccabile",
+        "Sono bravissimi, gentili e professionali",
+        "Troppa confusione"
+      ]
+    }
+  ]
+}
