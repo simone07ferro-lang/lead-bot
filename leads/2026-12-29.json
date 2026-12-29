@@ -1,0 +1,103 @@
+{
+  "data": "2026-12-29",
+  "lead": [
+    {
+      "data": "2026-12-29",
+      "ricerca": "Centro estetico Torino Santa Rita",
+      "nome": "Un'Ora per Te",
+      "place_id": "ChIJy_JvTioTiEcRKCgL7ZkY-bg",
+      "categoria": "Centro estetico",
+      "indirizzo": "Via Tripoli, 121/D, 10137 Torino TO, Italia",
+      "telefono": "+39 011 276 5387",
+      "voto": 4.4,
+      "recensioni": 245,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Un'Ora%20per%20Te&query_place_id=ChIJy_JvTioTiEcRKCgL7ZkY-bg",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "martedì",
+          "hours": "08:30 to 20:30"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "08:30 to 20:30"
+        },
+        {
+          "day": "giovedì",
+          "hours": "08:30 to 20:30"
+        },
+        {
+          "day": "venerdì",
+          "hours": "08:30 to 20:30"
+        },
+        {
+          "day": "sabato",
+          "hours": "08:30 to 19"
+        },
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "lunedì",
+          "hours": "08:30 to 20:30"
+        }
+      ],
+      "estratti_recensioni": [
+        "Servizio impeccabile da parte di Debora: una vera professionista! Manicure e pedicure con semi permanente perfetti! Grazie ancora per gentilezza e professionalità!",
+        "Valido centro estetico!  Personale qualificato e molto gentile 😉",
+        "Attenzione: Create  dipendenza! 😂💅 Oggi mi avete fatto delle unghie talmente belle che non riesco a smettere di guardarle! Vi siete superate, proprio come le volevo. Bravissime, gentilissime e sempre una certezza. Grazie ragazze! ❤️✨"
+      ]
+    },
+    {
+      "data": "2026-12-29",
+      "ricerca": "Centro estetico Torino Santa Rita",
+      "nome": "Artestetica",
+      "place_id": "ChIJ30QDCNVsiEcRFsGHbnADaiM",
+      "categoria": "Centro estetico",
+      "indirizzo": "Via Monfalcone, 109, 10136 Torino TO, Italia",
+      "telefono": "+39 011 394642",
+      "voto": 4.9,
+      "recensioni": 137,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Artestetica&query_place_id=ChIJ30QDCNVsiEcRFsGHbnADaiM",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "martedì",
+          "hours": "09 to 19"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "09 to 19"
+        },
+        {
+          "day": "giovedì",
+          "hours": "09 to 19"
+        },
+        {
+          "day": "venerdì",
+          "hours": "09 to 19"
+        },
+        {
+          "day": "sabato",
+          "hours": "08 to 13"
+        },
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "lunedì",
+          "hours": "10 to 19"
+        }
+      ],
+      "estratti_recensioni": [
+        "Frequento questo centro estetico da poco tempo e non potrei essere più soddisfatta. Fin dal primo momento si viene accolti da un'atmosfera calda, rilassante e da un profumo delizioso.<br>Grazie",
+        "Conosco Gilda ,Romina eTinada tanti anni...da poco ho fatto dei trattamenti viso e corpo con ottimi risultati e massima esperienza ...ho  ritrovato la forza per sbloccarmi da un periodo difficile ...ora mi vedo e mi sento un altra persona.",
+        "Grazie, ci sarebbero tante altre parole da spendere, ma questa le raccoglie quasi tutte al meglio. Ho provato diversi servizi ed in ognuno mi sono sentita coccolata, accolta ed ascoltata, cosa non facile e rara da trovare. Un grazie per l’umanità prima di tutto, che unita agli ottimi servizi rende tutto piacevole e perfetto. ❤️",
+        "Ragazze competenti nel campo , ottimo massaggio! Gentilezza e pulizia in tutto il settore consiglio a tutte!",
+        "Centro estetico molto bello e curato. Personale cortese e professionale. Comodo da raggiungere. Un posto dove ci si sente subito a proprio agio. Consigliatissimo!"
+      ]
+    }
+  ]
+}
