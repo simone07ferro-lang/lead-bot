@@ -1,38 +1,34 @@
 {
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "lead": [
     {
-      "data": "2026-12-29",
-      "ricerca": "Centro estetico Torino Santa Rita",
-      "nome": "Un'Ora per Te",
-      "place_id": "ChIJy_JvTioTiEcRKCgL7ZkY-bg",
+      "data": "2026-12-30",
+      "ricerca": "Nail salon Torino Santa Rita",
+      "nome": "Yijia Nails Spa",
+      "place_id": "ChIJF8nQ7jZtiEcR-503AQJObXw",
       "categoria": "Centro estetico",
-      "indirizzo": "Via Tripoli, 121/D, 10137 Torino TO, Italia",
-      "telefono": "+39 011 276 5387",
-      "voto": 4.4,
-      "recensioni": 245,
-      "maps": "https://www.google.com/maps/search/?api=1&query=Un'Ora%20per%20Te&query_place_id=ChIJy_JvTioTiEcRKCgL7ZkY-bg",
+      "indirizzo": "Corso Sebastopoli, 223B, 10137 Torino TO, Italia",
+      "telefono": "+39 338 388 8346",
+      "voto": 4.6,
+      "recensioni": 250,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Yijia%20Nails%20Spa&query_place_id=ChIJF8nQ7jZtiEcR-503AQJObXw",
       "instagram": "",
       "orari": [
         {
-          "day": "martedì",
-          "hours": "08:30 to 20:30"
-        },
-        {
           "day": "mercoledì",
-          "hours": "08:30 to 20:30"
+          "hours": "09 to 20"
         },
         {
           "day": "giovedì",
-          "hours": "08:30 to 20:30"
+          "hours": "09 to 20"
         },
         {
           "day": "venerdì",
-          "hours": "08:30 to 20:30"
+          "hours": "Chiuso"
         },
         {
           "day": "sabato",
-          "hours": "08:30 to 19"
+          "hours": "09 to 20"
         },
         {
           "day": "domenica",
@@ -40,63 +36,18 @@
         },
         {
           "day": "lunedì",
-          "hours": "08:30 to 20:30"
-        }
-      ],
-      "estratti_recensioni": [
-        "Servizio impeccabile da parte di Debora: una vera professionista! Manicure e pedicure con semi permanente perfetti! Grazie ancora per gentilezza e professionalità!",
-        "Valido centro estetico!  Personale qualificato e molto gentile 😉",
-        "Attenzione: Create  dipendenza! 😂💅 Oggi mi avete fatto delle unghie talmente belle che non riesco a smettere di guardarle! Vi siete superate, proprio come le volevo. Bravissime, gentilissime e sempre una certezza. Grazie ragazze! ❤️✨"
-      ]
-    },
-    {
-      "data": "2026-12-29",
-      "ricerca": "Centro estetico Torino Santa Rita",
-      "nome": "Artestetica",
-      "place_id": "ChIJ30QDCNVsiEcRFsGHbnADaiM",
-      "categoria": "Centro estetico",
-      "indirizzo": "Via Monfalcone, 109, 10136 Torino TO, Italia",
-      "telefono": "+39 011 394642",
-      "voto": 4.9,
-      "recensioni": 137,
-      "maps": "https://www.google.com/maps/search/?api=1&query=Artestetica&query_place_id=ChIJ30QDCNVsiEcRFsGHbnADaiM",
-      "instagram": "",
-      "orari": [
+          "hours": "09 to 20"
+        },
         {
           "day": "martedì",
-          "hours": "09 to 19"
-        },
-        {
-          "day": "mercoledì",
-          "hours": "09 to 19"
-        },
-        {
-          "day": "giovedì",
-          "hours": "09 to 19"
-        },
-        {
-          "day": "venerdì",
-          "hours": "09 to 19"
-        },
-        {
-          "day": "sabato",
-          "hours": "08 to 13"
-        },
-        {
-          "day": "domenica",
-          "hours": "Chiuso"
-        },
-        {
-          "day": "lunedì",
-          "hours": "10 to 19"
+          "hours": "09 to 20"
         }
       ],
       "estratti_recensioni": [
-        "Frequento questo centro estetico da poco tempo e non potrei essere più soddisfatta. Fin dal primo momento si viene accolti da un'atmosfera calda, rilassante e da un profumo delizioso.<br>Grazie",
-        "Conosco Gilda ,Romina eTinada tanti anni...da poco ho fatto dei trattamenti viso e corpo con ottimi risultati e massima esperienza ...ho  ritrovato la forza per sbloccarmi da un periodo difficile ...ora mi vedo e mi sento un altra persona.",
-        "Grazie, ci sarebbero tante altre parole da spendere, ma questa le raccoglie quasi tutte al meglio. Ho provato diversi servizi ed in ognuno mi sono sentita coccolata, accolta ed ascoltata, cosa non facile e rara da trovare. Un grazie per l’umanità prima di tutto, che unita agli ottimi servizi rende tutto piacevole e perfetto. ❤️",
-        "Ragazze competenti nel campo , ottimo massaggio! Gentilezza e pulizia in tutto il settore consiglio a tutte!",
-        "Centro estetico molto bello e curato. Personale cortese e professionale. Comodo da raggiungere. Un posto dove ci si sente subito a proprio agio. Consigliatissimo!"
+        "Questo centro è una garanzia. Ogni volta esco molto soddisfatta per accoglienza gentilezza e professionalità. Tutto lo staff ti fa sentire a tuo agio. Grazie a tutte! Provate e rimarrete molto soddisfatte. 👍🏻 ho aggiunto la foto a più di 3 settimane. A parte ricrescita unghie perfette 👍🏻👍🏻",
+        "​Prima esperienza in questo salone molto deludente per quanto riguarda le unghie. Sono arrivata con pochi minuti di ritardo a causa del parcheggio e ho trovato la proprietaria visibilmente nervosa e scocciata; durante il trattamento sembrava \"elettrica\" e ha lavorato alla velocità della luce. Il risultato è stato pieno di difetti: bordi scoperti e, una volta a casa, ho notato anche che le unghie e",
+        "Personale super professionale; sono tutte molto precise e preparate.",
+        "Sono da anni che vengo mi trovo benissimo. Le ragazze molto preparate la proprietaria una ragazza gentilissima .Consiglio di andare 😘"
       ]
     }
   ]
