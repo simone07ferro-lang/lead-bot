@@ -1,0 +1,103 @@
+{
+  "data": "2027-01-01",
+  "lead": [
+    {
+      "data": "2027-01-01",
+      "ricerca": "Officina auto Torino Santa Rita",
+      "nome": "Autorimessa Autoriparazioni Ferrara",
+      "place_id": "ChIJpdEbvs0SiEcRhu425VTmvQI",
+      "categoria": "Officina per macchine",
+      "indirizzo": "Via Giovanni Spano, 33/7, 10134 Torino TO, Italia",
+      "telefono": "+39 340 360 2719",
+      "voto": 4.9,
+      "recensioni": 122,
+      "maps": "https://www.google.com/maps/search/?api=1&query=Autorimessa%20Autoriparazioni%20Ferrara&query_place_id=ChIJpdEbvs0SiEcRhu425VTmvQI",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "venerdì",
+          "hours": "06 to 01"
+        },
+        {
+          "day": "sabato",
+          "hours": "06 to 01"
+        },
+        {
+          "day": "domenica",
+          "hours": "07 to 12, 19 to 01"
+        },
+        {
+          "day": "lunedì",
+          "hours": "06 to 01"
+        },
+        {
+          "day": "martedì",
+          "hours": "06 to 01"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "06 to 01"
+        },
+        {
+          "day": "giovedì",
+          "hours": "06 to 01"
+        }
+      ],
+      "estratti_recensioni": [
+        "Davvero gentili e disponibili. Prezzo onesto, vicinissimo all’Inalpi Arena e ti spiegano anche come arrivarci !",
+        "Ottima accoglienza e servizio.<br>Molto disponibili e gentili<br>Ottima posizione per Inalpi arena e Stadio Olimpico<br>Bravi!",
+        "Officina gestita da una persona professionale ma soprattutto molto onesta. Da consigliare senza alcun dubbio",
+        "Professionali e disponibili ottimo servizio"
+      ]
+    },
+    {
+      "data": "2027-01-01",
+      "ricerca": "Officina auto Torino Santa Rita",
+      "nome": "I. L. Auto centro tagliandi multimarca",
+      "place_id": "ChIJXyi2qtxsiEcRiudFfV5ZRRI",
+      "categoria": "Officina autoriparazioni",
+      "indirizzo": "Via Issiglio, 129, 10141 Torino TO, Italia",
+      "telefono": "+39 011 386394",
+      "voto": 4.8,
+      "recensioni": 95,
+      "maps": "https://www.google.com/maps/search/?api=1&query=I.%20L.%20Auto%20centro%20tagliandi%20multimarca&query_place_id=ChIJXyi2qtxsiEcRiudFfV5ZRRI",
+      "instagram": "",
+      "orari": [
+        {
+          "day": "venerdì",
+          "hours": "08 to 18:30"
+        },
+        {
+          "day": "sabato",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "domenica",
+          "hours": "Chiuso"
+        },
+        {
+          "day": "lunedì",
+          "hours": "08 to 18"
+        },
+        {
+          "day": "martedì",
+          "hours": "08 to 19"
+        },
+        {
+          "day": "mercoledì",
+          "hours": "08 to 19"
+        },
+        {
+          "day": "giovedì",
+          "hours": "08 to 19"
+        }
+      ],
+      "estratti_recensioni": [
+        "Meccanico molto esperto e molto onesto. Caldamente comunque!",
+        "Vado da lui da 30 anni, onesto e competente.",
+        "Forse i migliori meccanici di Torino. Serietà, competenza e onestà. Un punto di riferimento",
+        "Gianni e Piero sono un granitico punto di riferimento: professionisti di enormi competenza, correttezza, onestà e gentilezza."
+      ]
+    }
+  ]
+}
